@@ -1,0 +1,131 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f0e6;
+    color: #3d2914;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h1 {
+    font-size: 3rem;
+    color: #a0522d;
+    margin-bottom: 30px;
+}
+
+.search {
+    display: flex;
+    margin-bottom: 30px;
+}
+
+#city-input {
+    flex: 1;
+    padding: 15px;
+    font-size: 1.2rem;
+    border: 2px solid #e0d8d0;
+    border-radius: 50px 0 0 50px;
+    outline: none;
+}
+
+#search-btn {
+    padding: 15px 30px;
+    background: #a0522d;
+    color: white;
+    border: none;
+    border-radius: 0 50px 50px 0;
+    cursor: pointer;
+}
+
+#search-btn:hover {
+    background: #c07a5a;
+}
+
+.loading, .error {
+    font-size: 1.2rem;
+    margin: 20px 0;
+    color: #a0522d;
+}
+
+.error {
+    color: #d2691e;
+}
+
+.current-weather {
+    background: #fdf8f0;
+    padding: 30px;
+    border-radius: 20px;
+    margin: 30px 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+#city-name {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+.temp {
+    font-size: 4rem;
+    font-weight: bold;
+    color: #a0522d;
+}
+
+.description {
+    font-size: 1.5rem;
+    text-transform: capitalize;
+    margin: 10px 0;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 20px 0;
+    font-size: 1.2rem;
+}
+
+#weather-icon {
+    width: 150px;
+    height: 150px;
+}
+
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.forecast-day {
+    background: #f5f0e6;
+    padding: 15px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.forecast-day h3 {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+
+.forecast-day img {
+    width: 60px;
+    height: 60px;
+}
+
+.forecast-temp {
+    font-size: 1.3rem;
+    font-weight: bold;
+    color: #a0522d;
+}
